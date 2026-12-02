@@ -1,0 +1,22 @@
+Subset,n,Model,MAE,R2
+all university,142,Previous GPA only,0.1961,0.3683
+all university,142,Ridge,0.1796,0.4759
+all university,142,Random Forest,0.0836,0.8445
+all university,142,XGBoost,0.0947,0.8192
+all university,142,LightGBM,0.0855,0.8399
+all university,142,CatBoost,0.0939,0.8185
+all university,142,CARE (proposed),0.0914,0.8287
+verified in both files,116,Previous GPA only,0.2018,0.2626
+verified in both files,116,Ridge,0.179,0.4264
+verified in both files,116,Random Forest,0.0822,0.8447
+verified in both files,116,XGBoost,0.0949,0.8085
+verified in both files,116,LightGBM,0.085,0.8316
+verified in both files,116,CatBoost,0.0934,0.8096
+verified in both files,116,CARE (proposed),0.092,0.8159
+CGPA differs from previous SGPA,120,Previous GPA only,0.1947,0.3067
+CGPA differs from previous SGPA,120,Ridge,0.1739,0.4614
+CGPA differs from previous SGPA,120,Random Forest,0.087,0.8252
+CGPA differs from previous SGPA,120,XGBoost,0.0966,0.7975
+CGPA differs from previous SGPA,120,LightGBM,0.0885,0.8157
+CGPA differs from previous SGPA,120,CatBoost,0.0956,0.7976
+CGPA differs from previous SGPA,120,CARE (proposed),0.0933,0.8074

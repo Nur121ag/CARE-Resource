@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CARE-Recourse: Student Performance</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <div class="brand">CARE-Recourse<span>Calibrated, agreement-checked, reachable and explained advice</span></div>
+  <nav role="tablist">
+    <button role="tab" data-view="student" aria-selected="true">Student</button>
+    <button role="tab" data-view="batch" aria-selected="false">Class list</button>
+    <button role="tab" data-view="card" aria-selected="false">Model card</button>
+  </nav>
+</header>
+
+<main>
+  <section id="view-student" class="view grid">
+    <form id="form" class="panel" novalidate>
+      <div class="seg" id="domain" role="radiogroup" aria-label="Student type">
+        <button type="button" data-d="university" aria-pressed="true">University</button>
+        <button type="button" data-d="school" aria-pressed="false">School</button>
+      </div>
+      <h2>Profile</h2>
+      <div id="core" class="fields"></div>
+      <details><summary>More details</summary><div id="rich" class="fields"></div></details>
+      <p id="error" class="error" role="alert"></p>
+      <button class="primary" type="submit">Predict</button>
+    </form>
+
+    <div class="col">
+      <div id="empty" class="panel muted">Fill in the profile and select Predict.</div>
+      <div id="out" hidden>
+        <div class="panel">
+          <h2>Prediction</h2>
+          <div class="headline"><strong id="gpa"></strong><span id="scale"></span><span id="risk" class="chip"></span></div>
+          <div class="band" aria-hidden="true"><i id="range"></i><b id="point"></b></div>
+          <p id="interval"></p>
+          <p id="domainNote" class="note"></p>
+        </div>
+        <div class="panel">
+          <h2>What drives this prediction</h2>
+          <div id="shap"></div>
+          <p class="note">Bars show how each answer moved the predicted percentile. They describe the model, not cause and effect. ● marks answers a student can change.</p>
+        </div>
+        <div class="panel">
+          <h2>Options to consider</h2>
+          <div id="options"></div>
+          <p class="note">Gains are changes in the model's prediction, checked across five models. They do not guarantee a change in real grades.</p>
+        </div>
+        <div class="panel">
+          <h2>What if</h2>
+          <div id="sliders" class="fields"></div>
+          <p id="sim" class="sim"></p>
+          <button id="reset" type="button" class="ghost">Reset to profile</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="view-batch" class="view" hidden>
+    <div class="panel">
+      <h2>Class list</h2>
+      <p>Upload a CSV with one row per student. The list is ranked from lowest to highest predicted percentile. Files are processed in memory and not stored.</p>
+      <div class="row">
+        <label>Student type <select id="bdomain"><option value="university">University</option><option value="school">School</option></select></label>
+        <a id="tpl" class="ghost" href="/api/template/university">Download template</a>
+        <label class="ghost file">Choose CSV<input id="file" type="file" accept=".csv,text/csv"></label>
+      </div>
+      <p id="berror" class="error" role="alert"></p>
+      <div id="bout" class="scroll"></div>
+    </div>
+  </section>
+
+  <section id="view-card" class="view" hidden>
+    <div class="panel" id="card"></div>
+  </section>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

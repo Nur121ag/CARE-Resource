@@ -1,0 +1,11 @@
+Check,n,MAE,R2
+"RF, random folds",956,0.0948,0.7664
+"RF, students with the same (previous, current) GPA kept together",956,0.095,0.7787
+"RF, train on first 480 records -> test on the rest",476,0.2938,-0.5758
+"RF, train on the rest -> test on first 480 records",480,0.1748,0.314
+"Linear, previous GPA only",956,0.1806,0.4194
+"Linear, previous GPA + which part of the file",956,0.1206,0.6873
+"Linear, previous GPA only, within first 480 records",480,0.1206,0.701
+"RF, all features, within first 480 records",480,0.0895,0.8012
+"Linear, previous GPA only, within remaining records",476,0.12,0.6785
+"RF, all features, within remaining records",476,0.0693,0.8515

@@ -1,0 +1,6 @@
+Setting,Model,CV MAE,CV RMSE,CV R2,Time (s)
+"Wide features, percentile target",Ridge,0.2240 ± 0.0044,0.2634 ± 0.0049,0.1440 ± 0.0198,0.3
+"Wide features, percentile target",Random Forest,0.1858 ± 0.0040,0.2346 ± 0.0039,0.3208 ± 0.0078,3.7
+"Wide features, percentile target",XGBoost,0.1869 ± 0.0028,0.2346 ± 0.0033,0.3211 ± 0.0117,4.2
+"Wide features, percentile target",LightGBM,0.1871 ± 0.0030,0.2359 ± 0.0035,0.3131 ± 0.0157,1.6
+"Wide features, percentile target",CatBoost,0.1881 ± 0.0041,0.2361 ± 0.0039,0.3122 ± 0.0072,2.8

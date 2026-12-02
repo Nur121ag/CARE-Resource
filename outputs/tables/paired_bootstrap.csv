@@ -1,0 +1,27 @@
+Domain,CARE vs,MAE diff,CI low,CI high,Wilcoxon p,Verdict,p (Holm)
+university,Training median,-0.15891,-0.1869,-0.13154,0.0,CARE better,0.0
+university,Previous GPA only,-0.10466,-0.12632,-0.08278,0.0,CARE better,0.0
+university,Ridge,-0.08818,-0.10885,-0.06709,0.0,CARE better,0.0
+university,Ridge (own domain only),-0.05162,-0.06916,-0.03349,0.0,CARE better,0.0
+university,Conventional GPA/scale (CatBoost),-0.02357,-0.03869,-0.0093,0.00451,CARE better,0.04063
+university,Random Forest,0.00787,-0.00058,0.01643,0.06256,no clear difference,0.50046
+university,LightGBM (own domain only),0.00594,-0.0016,0.01307,0.09118,no clear difference,0.63823
+university,LightGBM,0.00592,-0.00053,0.01234,0.11381,no clear difference,0.68287
+university,XGBoost (own domain only),0.00613,-0.00131,0.01391,0.11535,no clear difference,0.68287
+university,Random Forest (own domain only),0.00558,-0.00278,0.01379,0.18325,no clear difference,0.733
+university,CatBoost (own domain only),0.00592,-0.00114,0.01321,0.19212,no clear difference,0.733
+university,XGBoost,-0.00325,-0.01191,0.00583,0.36106,no clear difference,0.733
+university,CatBoost,-0.00245,-0.00994,0.00511,0.80892,no clear difference,0.80892
+school,Conventional GPA/scale (CatBoost),-0.02551,-0.04299,-0.00841,0.00319,CARE better,0.04147
+school,Ridge,-0.01479,-0.02521,-0.00435,0.01692,CARE better,0.20298
+school,Previous GPA only,-0.01084,-0.0188,-0.00305,0.0384,CARE better,0.42241
+school,Training median,-0.01068,-0.01975,-0.00168,0.04433,CARE better,0.44327
+school,Ridge (own domain only),-0.01003,-0.01828,-0.00161,0.05987,CARE better,0.53881
+school,XGBoost (own domain only),-0.0067,-0.01499,0.00188,0.23875,no clear difference,1.0
+school,Random Forest,-0.00646,-0.01561,0.00234,0.24979,no clear difference,1.0
+school,Random Forest (own domain only),-0.00749,-0.01666,0.0014,0.25313,no clear difference,1.0
+school,CatBoost (own domain only),-0.00446,-0.01335,0.0046,0.38861,no clear difference,1.0
+school,LightGBM,-0.0035,-0.01216,0.0054,0.48417,no clear difference,1.0
+school,CatBoost,-0.0042,-0.01154,0.00326,0.57942,no clear difference,1.0
+school,LightGBM (own domain only),-0.00252,-0.01149,0.00656,0.69976,no clear difference,1.0
+school,XGBoost,-0.00243,-0.00948,0.00461,0.70575,no clear difference,1.0

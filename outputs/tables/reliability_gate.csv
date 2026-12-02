@@ -1,0 +1,3 @@
+Domain,Validation R2,95% lower bound,Reliable
+university,0.7648,0.685,True
+school,0.0889,0.0065,True

@@ -1,0 +1,9 @@
+University records,n
+xlsx rows,1194
+after removing the 2.68/3.15 placeholder pair,1054
+after removing CGPA = 0 or > 4 (no CGPA yet / entry error),1015
+after removing previous SGPA = 0 or > 4,1013
+after removing CGPA not confirmed by the linked record,974
+after removing previous SGPA not confirmed by the linked record,966
+after removing single placeholder values in unverified rows,960
+after removing near-duplicates (>= 21 of 25 equal fields),956

@@ -1,0 +1,21 @@
+Train,Test,Model,Setting,Spearman,AUC
+university,school,Ridge,Conventional (GPA/scale),0.1009,0.5525
+university,school,Ridge,Percentile,0.1007,0.5603
+university,school,Random Forest,Conventional (GPA/scale),0.0628,0.5401
+university,school,Random Forest,Percentile,0.1218,0.5863
+university,school,XGBoost,Conventional (GPA/scale),0.0508,0.5429
+university,school,XGBoost,Percentile,0.1122,0.5823
+university,school,LightGBM,Conventional (GPA/scale),0.0429,0.5263
+university,school,LightGBM,Percentile,0.1329,0.5827
+university,school,CatBoost,Conventional (GPA/scale),0.045,0.527
+university,school,CatBoost,Percentile,0.1361,0.5843
+school,university,Ridge,Conventional (GPA/scale),0.6185,0.8975
+school,university,Ridge,Percentile,0.642,0.9009
+school,university,Random Forest,Conventional (GPA/scale),-0.1529,0.3941
+school,university,Random Forest,Percentile,0.1547,0.6889
+school,university,XGBoost,Conventional (GPA/scale),-0.1207,0.3949
+school,university,XGBoost,Percentile,0.1848,0.6701
+school,university,LightGBM,Conventional (GPA/scale),0.2819,0.6655
+school,university,LightGBM,Percentile,0.2742,0.7556
+school,university,CatBoost,Conventional (GPA/scale),-0.1527,0.4176
+school,university,CatBoost,Percentile,0.1726,0.698

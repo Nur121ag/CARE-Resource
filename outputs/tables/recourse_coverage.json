@@ -1,0 +1,12 @@
+{
+  "students_queried": 72,
+  "method": {
+    "dice": 62,
+    "none": 10
+  },
+  "median_reachable_gain": 0.067145982890655,
+  "with_reachable_gain_ge_0.02": 62,
+  "with_raw_candidate": 62,
+  "with_accepted_3of5": 27,
+  "with_accepted_4of5": 17
+}

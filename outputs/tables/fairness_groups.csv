@@ -1,0 +1,9 @@
+Attribute,Group,n,n at risk,Model,MAE,Mean error (pred - actual),At-risk recall,Interpretable
+gender_male,Female,62,16,Random Forest,0.0907,0.0088,0.8125,True
+gender_male,Male,80,20,Random Forest,0.078,0.0007,0.75,True
+gender_male,Female,62,16,CARE (proposed),0.0936,0.0034,0.875,True
+gender_male,Male,80,20,CARE (proposed),0.0898,-0.0136,0.85,True
+disability,No disability,140,35,Random Forest,0.0839,0.0036,0.7714,True
+disability,Disability,2,1,Random Forest,0.0636,0.0501,1.0,False
+disability,No disability,140,35,CARE (proposed),0.0922,-0.0057,0.8571,True
+disability,Disability,2,1,CARE (proposed),0.0393,-0.0393,1.0,False

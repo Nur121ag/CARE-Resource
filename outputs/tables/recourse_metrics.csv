@@ -1,0 +1,4 @@
+Set,Counterfactuals,Students,Validity (CARE),Cross-model validity,Plausibility (LOF),Agreement >=3/5,Agreement >=4/5,Features changed,Effort,Mean gain (CARE),Mean gain (5 models)
+All DiCE candidates,381,62,0.7585,0.5932,1.0,0.2362,0.1601,1.8661,0.9795,0.0709,0.0237
+Accepted (3 of 5),87,27,1.0,0.8391,1.0,1.0,0.7011,2.092,1.2439,0.1506,0.0827
+"Accepted (4 of 5, sensitivity)",61,17,1.0,0.8557,1.0,1.0,1.0,2.1967,1.2824,0.1763,0.1056

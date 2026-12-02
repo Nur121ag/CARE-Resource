@@ -1,0 +1,163 @@
+{
+  "smoke": false,
+  "seed": 2026,
+  "rows": {
+    "School": 1502,
+    "University": 956
+  },
+  "split": {
+    "University": {
+      "train": 670,
+      "validation": 144,
+      "test": 142
+    },
+    "School": {
+      "train": 1050,
+      "validation": 225,
+      "test": 227
+    },
+    "total": {
+      "train": 1720,
+      "validation": 369,
+      "test": 369
+    }
+  },
+  "max_train_heldout_overlap": 20,
+  "lambda": {
+    "university": 1.1,
+    "school": 0.3
+  },
+  "best_single_university": "Random Forest",
+  "test": {
+    "university": {
+      "CARE (proposed)": {
+        "MAE": 0.0914,
+        "RMSE": 0.1209,
+        "R2": 0.8287,
+        "Spearman": 0.9078,
+        "GPA-MAE": 0.1717,
+        "AUC": 0.9666,
+        "F1": 0.8857
+      },
+      "Random Forest": {
+        "MAE": 0.0836,
+        "RMSE": 0.1152,
+        "R2": 0.8445,
+        "Spearman": 0.9167,
+        "GPA-MAE": 0.1462,
+        "AUC": 0.9699,
+        "F1": 0.8485
+      },
+      "Previous GPA only": {
+        "MAE": 0.1961,
+        "RMSE": 0.2321,
+        "R2": 0.3683,
+        "Spearman": 0.617,
+        "GPA-MAE": 0.3209,
+        "AUC": 0.8914,
+        "F1": 0.7458
+      },
+      "Training median": {
+        "MAE": 0.2503,
+        "RMSE": 0.292,
+        "R2": -0.0004,
+        "Spearman": null,
+        "GPA-MAE": 0.4175,
+        "AUC": 0.5,
+        "F1": 0.4045
+      }
+    },
+    "school": {
+      "CARE (proposed)": {
+        "MAE": 0.2384,
+        "RMSE": 0.2721,
+        "R2": 0.0697,
+        "Spearman": 0.2454,
+        "GPA-MAE": 0.3563,
+        "AUC": 0.6663,
+        "F1": 0.4603
+      },
+      "Random Forest": {
+        "MAE": 0.2449,
+        "RMSE": 0.2794,
+        "R2": 0.0198,
+        "Spearman": 0.1782,
+        "GPA-MAE": 0.3637,
+        "AUC": 0.6176,
+        "F1": 0.413
+      },
+      "Previous GPA only": {
+        "MAE": 0.2492,
+        "RMSE": 0.2813,
+        "R2": 0.0063,
+        "Spearman": 0.0913,
+        "GPA-MAE": 0.3679,
+        "AUC": 0.5589,
+        "F1": 0.2857
+      },
+      "Training median": {
+        "MAE": 0.2491,
+        "RMSE": 0.2822,
+        "R2": -0.0,
+        "Spearman": null,
+        "GPA-MAE": 0.3661,
+        "AUC": 0.5,
+        "F1": 0.3843
+      }
+    }
+  },
+  "conformal": [
+    {
+      "Domain": "university",
+      "n": 142,
+      "Mondrian coverage": 0.9366,
+      "CI low": 0.8831,
+      "CI high": 0.9706,
+      "Mondrian width": 0.4174,
+      "Global coverage": 0.993,
+      "Global width": 0.6349
+    },
+    {
+      "Domain": "school",
+      "n": 227,
+      "Mondrian coverage": 0.8899,
+      "CI low": 0.8417,
+      "CI high": 0.9274,
+      "Mondrian width": 0.7969,
+      "Global coverage": 0.8546,
+      "Global width": 0.7475
+    },
+    {
+      "Domain": "all",
+      "n": 369,
+      "Mondrian coverage": 0.9079,
+      "CI low": 0.8736,
+      "CI high": 0.9353,
+      "Mondrian width": 0.6508,
+      "Global coverage": 0.9079,
+      "Global width": 0.7042
+    }
+  ],
+  "reliable_domains": [
+    "university",
+    "school"
+  ],
+  "conventional_source_shap_share": 0.12743601686675848,
+  "care_actionable_shap_share": {
+    "university": 0.20020323082455088,
+    "school": 0.269528270927304
+  },
+  "recourse": {
+    "students_queried": 72,
+    "method": {
+      "dice": 62,
+      "none": 10
+    },
+    "median_reachable_gain": 0.067145982890655,
+    "with_reachable_gain_ge_0.02": 62,
+    "with_raw_candidate": 62,
+    "with_accepted_3of5": 27,
+    "with_accepted_4of5": 17
+  },
+  "bundle_mb": 13.3
+}

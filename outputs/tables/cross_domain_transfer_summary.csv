@@ -1,0 +1,5 @@
+Train,Test,Setting,Spearman,AUC
+school,university,Conventional (GPA/scale),0.095,0.554
+school,university,Percentile,0.286,0.743
+university,school,Conventional (GPA/scale),0.06,0.538
+university,school,Percentile,0.121,0.579

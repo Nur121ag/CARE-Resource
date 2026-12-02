@@ -1,0 +1,3 @@
+source,rows,gpa_mean,gpa_std,study_h,attendance,extracurricular,male,disability_n,same_gpa_share,income
+School,1502,4.589,0.51,2.155,58.688,0.71,0.664,1,0.125,52500.0
+University,956,3.303,0.487,3.117,87.457,0.427,0.554,19,0.151,50000.0

@@ -1,0 +1,10 @@
+Domain,Model,MAE,RMSE,R2,Spearman,AUC,F1,CARE minus variant: CI
+university,CARE (full),0.0914,0.1209,0.8287,0.9078,0.9666,0.8857,
+university,- residual experts (core stack only),0.1215,0.1575,0.7089,0.8474,0.9382,0.7792,"[-0.0430, -0.0175]"
+university,- stacking (single LightGBM core),0.0899,0.1212,0.8278,0.9098,0.9596,0.8611,"[-0.0043, +0.0073]"
+university,- percentile target (GPA/scale),0.0894,0.1234,0.8214,0.9041,0.9669,0.88,"[-0.0061, +0.0104]"
+university,- school data (university rows only),0.0871,0.124,0.8198,0.8998,0.9526,0.8485,"[-0.0051, +0.0131]"
+school,CARE (full),0.2384,0.2721,0.0697,0.2454,0.6663,0.4603,
+school,- residual experts (core stack only),0.2388,0.2726,0.0665,0.2488,0.6716,0.4151,
+school,- stacking (single LightGBM core),0.2409,0.2774,0.0334,0.22,0.6596,0.411,
+school,- percentile target (GPA/scale),0.2678,0.3152,-0.2479,0.1593,0.6104,0.3949,

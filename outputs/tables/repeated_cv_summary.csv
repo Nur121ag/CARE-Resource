@@ -1,0 +1,8 @@
+,Mean MAE,SD,Mean rank
+Random Forest,0.0958,0.0054,1.8
+LightGBM,0.0976,0.0074,1.9
+CARE (proposed),0.1004,0.0096,3.2
+XGBoost,0.1032,0.0075,4.1
+CatBoost,0.1039,0.0077,4.0
+Previous GPA only,0.1835,0.0062,6.4
+Ridge,0.1843,0.0075,6.6

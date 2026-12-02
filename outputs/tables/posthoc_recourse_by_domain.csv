@@ -1,0 +1,3 @@
+Domain,Students queried,With an accepted option (3/5),With an accepted option (4/5),Candidates,Accepted,Mean gain CARE (accepted),Mean gain 5 models (accepted),Largest gain CARE,Accepted options that raise attendance
+school,20,2,1,75,4,0.076,0.028,0.085,0.5
+university,52,25,16,306,83,0.154,0.085,0.405,0.831
